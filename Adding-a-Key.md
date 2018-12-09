@@ -1,0 +1,1 @@
+Key - they must be True in the room that you want the user to pick them up and False in the room that you want the User to use them.  This is bad coding but that's life.  If I were a smarter woman, I'd change that.  I am not a smarter woman.  
